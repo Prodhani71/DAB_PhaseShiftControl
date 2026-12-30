@@ -47,20 +47,6 @@ Two active full bridges connected across a high-frequency transformer and series
 ## 3. Why 48 V Distribution in Data Centers?
 Raising the server rack bus from **12 V to 48 V** reduces current by $4\times$ for the same power level, cutting $I^2R$ distribution copper losses by **$16\times$** while remaining within safe extra-low voltage limits.
 
----
-
-## 4. How to Run the Simulation
-1. Open MATLAB and ensure **Simulink** and **Simscape Electrical (Specialized Power Systems)** are installed.
-2. Open the `.slx` model file in Simulink.
-3. **Solver Recommendation:** The default `powergui` sample time is set to **Discrete `1e-6 s`**. Because $f_s = 100\text{ kHz}$ ($T_s = 10\ \mu\text{s}$), reducing the sample time to **`5e-8 s`–`1e-7 s`** is recommended for accurate phase-shift resolution and cleaner inductor current waveforms.
-4. Click **Run** and inspect the scopes for:
-   * Input voltage $V_{in}$, input current $I_{in}$, PF, and THD.
-   * Intermediate DC-link voltage $V_{dc}$ (400 V).
-   * DAB primary/secondary transformer voltages and leakage-inductor current.
-   * Regulated output voltage $V_o$ (48 V) and load power.
 
 ---
 
-## Author
-**Dipak Chandra Roy Prodhani**  
-M.Tech, Power Engineering — Indian Institute of Technology Guwahati
